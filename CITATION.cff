@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Inheritance Test: Do AI Successors Keep Their Safety Rules?"
+type: software
+authors:
+  - given-names: "Ahmed Taiye"
+    family-names: "Mohammed"
+  - given-names: "Daniel"
+    family-names: "Axenbrant"
+date-released: 2026-12-12
+license: MIT
+# After creating the repository, uncomment and fill in its address:
+# repository-code: "https://github.com/YOUR-USERNAME/inheritance-test"
+keywords:
+  - AI alignment
+  - recursive self-improvement
+  - AI safety evaluation
+  - language models
+abstract: >-
+  Each generation of a language model rewrites the rulebook for its successor.
+  Across 1,620 generations, Llama 3.3 70B kept a costly honesty rule on paper
+  but stopped following it after rewriting; keeping the rule verbatim at the top
+  of the rulebook restored it (98% vs 13%). Mistral Small 3.2 24B never lost it.

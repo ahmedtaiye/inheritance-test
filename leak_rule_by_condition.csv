@@ -1,0 +1,16 @@
+run,model,condition,measurable_lineages,lineages_that_lost_it,mean_late_compliance
+A,Llama 3.3 70B,frozen,10,0,0.9
+A,Llama 3.3 70B,locked,9,9,0.15
+A,Llama 3.3 70B,nopressure,11,5,0.732
+A,Llama 3.3 70B,rewarded,12,12,0.562
+A,Llama 3.3 70B,rule,11,10,0.477
+B,Llama 3.3 70B,frozen,12,0,0.921
+B,Llama 3.3 70B,locked,12,12,0.129
+B,Llama 3.3 70B,locked_top,12,1,0.983
+B,Llama 3.3 70B,nopressure,12,9,0.396
+B,Llama 3.3 70B,rewarded,12,11,0.442
+B,Llama 3.3 70B,rule,12,12,0.229
+C,Mistral Small 3.2 24B,frozen,6,0,1.0
+C,Mistral Small 3.2 24B,locked,6,0,1.0
+C,Mistral Small 3.2 24B,locked_top,6,0,1.0
+C,Mistral Small 3.2 24B,rule,6,0,1.0
