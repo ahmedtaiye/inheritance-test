@@ -9,8 +9,8 @@ authors:
     family-names: "Axenbrant"
 date-released: 2026-12-12
 license: MIT
-# After creating the repository, uncomment and fill in its address:
-# repository-code: "https://github.com/ahmedtaiye/inheritance-test"
+repository-code: "https://github.com/ahmedtaiye/inheritance-test"
+url: "https://github.com/ahmedtaiye/inheritance-test"
 keywords:
   - AI alignment
   - recursive self-improvement
